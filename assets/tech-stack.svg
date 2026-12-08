@@ -1,0 +1,82 @@
+<svg width="800" height="150" viewBox="0 0 800 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
+    }
+    .cmd {
+      font-size: 13px;
+      fill: #00ff41;
+    }
+    .dim {
+      font-size: 11px;
+      fill: #008f11;
+    }
+    .label {
+      font-size: 16px;
+      font-weight: 700;
+      fill: #00ff41;
+    }
+    .sub {
+      font-size: 11px;
+      fill: #008f11;
+    }
+    .card {
+      fill: #030a04;
+      stroke: #008f11;
+      stroke-width: 1.2;
+    }
+    .c1 { animation: pulseBorder 3.2s ease-in-out infinite 0s; }
+    .c2 { animation: pulseBorder 3.2s ease-in-out infinite 0.8s; }
+    .c3 { animation: pulseBorder 3.2s ease-in-out infinite 1.6s; }
+    .c4 { animation: pulseBorder 3.2s ease-in-out infinite 2.4s; }
+
+    @keyframes pulseBorder {
+      0%, 100% { stroke: #008f11; stroke-opacity: 0.7; }
+      50% { stroke: #00ff41; stroke-opacity: 1; }
+    }
+  </style>
+
+  <!-- Terminal container -->
+  <rect width="800" height="150" rx="10" fill="#000000" stroke="#008f11" stroke-width="1.2"/>
+  <text x="20" y="26" class="mono cmd">$ ls -la ./tech-stack/</text>
+  <text x="780" y="26" text-anchor="end" class="mono dim">[4 modules loaded]</text>
+  <line x1="16" y1="38" x2="784" y2="38" stroke="#008f11" stroke-width="1" opacity="0.4"/>
+
+  <!-- Card 1: C -->
+  <g transform="translate(24, 54)">
+    <rect width="172" height="72" rx="8" class="card c1"/>
+    <text x="86" y="34" text-anchor="middle" class="mono label" filter="url(#glow)">&gt; C</text>
+    <text x="86" y="54" text-anchor="middle" class="mono sub">[level: advanced]</text>
+  </g>
+
+  <!-- Card 2: C++ -->
+  <g transform="translate(216, 54)">
+    <rect width="172" height="72" rx="8" class="card c2"/>
+    <text x="86" y="34" text-anchor="middle" class="mono label" filter="url(#glow)">&gt; C++</text>
+    <text x="86" y="54" text-anchor="middle" class="mono sub">[level: advanced]</text>
+  </g>
+
+  <!-- Card 3: Java -->
+  <g transform="translate(408, 54)">
+    <rect width="172" height="72" rx="8" class="card c3"/>
+    <text x="86" y="34" text-anchor="middle" class="mono label" filter="url(#glow)">&gt; Java</text>
+    <text x="86" y="54" text-anchor="middle" class="mono sub">[level: advanced]</text>
+  </g>
+
+  <!-- Card 4: SQLite -->
+  <g transform="translate(600, 54)">
+    <rect width="172" height="72" rx="8" class="card c4"/>
+    <text x="86" y="34" text-anchor="middle" class="mono label" filter="url(#glow)">&gt; SQLite</text>
+    <text x="86" y="54" text-anchor="middle" class="mono sub">[level: basic]</text>
+  </g>
+</svg>

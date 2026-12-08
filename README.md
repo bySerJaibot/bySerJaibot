@@ -1,18 +1,24 @@
-# About Me:
-UEx - Software Engineering Student<br><br>Just so curious about everything surrounding computers and it's uses. <br>Also it's applications (Not only software one's)<br><br>Scared about blue light.
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-
-# 📊 GitHub Stats:
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bySerJaibot&theme=shadow_green&hide_border=true&include_all_commits=true&count_private=true" alt="Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bySerJaibot&theme=shadow_green&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Langs" />
-  <br/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=bySerJaibot&theme=shadow_green&hide_border=true" alt="Streak" />
+  <img src="./assets/header.svg" alt="bySerJaibot header" width="100%" />
 </p>
 
+## About Me
+- 🎓 **UEx** — Software Engineering Student
+- Just so curious about everything surrounding computers and its uses
+- Also its applications *(not only software ones)*
+- Experimenting with AI
+- Scared about blue light and deskilling *(hence the green/dark vibe)*
+
+## 💻 Tech Stack
+<p align="center">
+  <img src="./assets/tech-stack.svg" alt="Tech Stack" width="100%" />
+</p>
+
+## 📊 GitHub Stats
+<p align="center">
+  <img src="./assets/stats.svg" alt="bySerJaibot Matrix Stats" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/footer.svg" alt="Animated wave footer" width="100%" />
+</p>
