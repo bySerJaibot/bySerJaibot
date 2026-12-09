@@ -26,7 +26,7 @@
 
   <rect x="24" y="78" width="155" height="72" rx="6" fill="#030a04" stroke="#008f11" stroke-width="1"/>
   <text x="38" y="102" class="mono dim">COMMITS (1Y)</text>
-  <text x="38" y="132" class="mono val" filter="url(#glow)">171</text>
+  <text x="38" y="132" class="mono val" filter="url(#glow)">173</text>
 
   <rect x="193" y="78" width="155" height="72" rx="6" fill="#030a04" stroke="#008f11" stroke-width="1"/>
   <text x="207" y="102" class="mono dim">STARS</text>
