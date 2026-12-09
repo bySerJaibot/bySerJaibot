@@ -6,7 +6,7 @@ USERNAME = os.environ.get("GITHUB_ACTOR", "bySerJaibot")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OUT_PATH = os.path.join("assets", "stats.svg")
 EXCLUDED_REPOS = {
-    r.strip().lower()
+    r.strip().strip('"').strip("'").lower().split("/")[-1]
     for r in os.environ.get("EXCLUDED_REPOS", "").split(",")
     if r.strip()
 }
