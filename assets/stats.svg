@@ -26,7 +26,7 @@
 
   <rect x="24" y="78" width="155" height="72" rx="6" fill="#030a04" stroke="#008f11" stroke-width="1"/>
   <text x="38" y="102" class="mono dim">COMMITS (1Y)</text>
-  <text x="38" y="132" class="mono val" filter="url(#glow)">165</text>
+  <text x="38" y="132" class="mono val" filter="url(#glow)">167</text>
 
   <rect x="193" y="78" width="155" height="72" rx="6" fill="#030a04" stroke="#008f11" stroke-width="1"/>
   <text x="207" y="102" class="mono dim">STARS</text>
@@ -34,7 +34,7 @@
 
   <rect x="24" y="164" width="155" height="72" rx="6" fill="#030a04" stroke="#008f11" stroke-width="1"/>
   <text x="38" y="188" class="mono dim">REPOSITORIES</text>
-  <text x="38" y="218" class="mono val" filter="url(#glow)">2</text>
+  <text x="38" y="218" class="mono val" filter="url(#glow)">25</text>
 
   <rect x="193" y="164" width="155" height="72" rx="6" fill="#030a04" stroke="#008f11" stroke-width="1"/>
   <text x="207" y="188" class="mono dim">FOLLOWERS</text>
@@ -44,5 +44,8 @@
   <line x1="380" y1="78" x2="768" y2="78" stroke="#008f11" stroke-width="1" opacity="0.3"/>
   <text x="380" y="106" class="mono dim">Language distribution across owned repos:</text>
 
-  <text x="380" y="148" class="mono label">Python</text><text x="768" y="148" text-anchor="end" class="mono dim">100.0%</text><rect x="380" y="154" width="388" height="8" rx="2" fill="#041407" stroke="#008f11" stroke-width="0.6"/><rect x="380" y="154" width="320" height="8" rx="2" fill="#00ff41"><animate attributeName="width" from="0" to="320" dur="1.2s" begin="0.0s" fill="freeze"/></rect>
+  <text x="380" y="148" class="mono label">Jupyter Notebook</text><text x="768" y="148" text-anchor="end" class="mono dim">88.4%</text><rect x="380" y="154" width="388" height="8" rx="2" fill="#041407" stroke="#008f11" stroke-width="0.6"/><rect x="380" y="154" width="282" height="8" rx="2" fill="#00ff41"><animate attributeName="width" from="0" to="282" dur="1.2s" begin="0.0s" fill="freeze"/></rect>
+  <text x="380" y="178" class="mono label">Java</text><text x="768" y="178" text-anchor="end" class="mono dim">5.2%</text><rect x="380" y="184" width="388" height="8" rx="2" fill="#041407" stroke="#008f11" stroke-width="0.6"/><rect x="380" y="184" width="16" height="8" rx="2" fill="#00ff41"><animate attributeName="width" from="0" to="16" dur="1.2s" begin="0.25s" fill="freeze"/></rect>
+  <text x="380" y="208" class="mono label">C++</text><text x="768" y="208" text-anchor="end" class="mono dim">4.8%</text><rect x="380" y="214" width="388" height="8" rx="2" fill="#041407" stroke="#008f11" stroke-width="0.6"/><rect x="380" y="214" width="15" height="8" rx="2" fill="#00ff41"><animate attributeName="width" from="0" to="15" dur="1.2s" begin="0.5s" fill="freeze"/></rect>
+  <text x="380" y="238" class="mono label">Makefile</text><text x="768" y="238" text-anchor="end" class="mono dim">0.8%</text><rect x="380" y="244" width="388" height="8" rx="2" fill="#041407" stroke="#008f11" stroke-width="0.6"/><rect x="380" y="244" width="8" height="8" rx="2" fill="#00ff41"><animate attributeName="width" from="0" to="8" dur="1.2s" begin="0.75s" fill="freeze"/></rect>
 </svg>
