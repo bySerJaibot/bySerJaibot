@@ -5,6 +5,11 @@ import urllib.request
 USERNAME = os.environ.get("GITHUB_ACTOR", "bySerJaibot")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OUT_PATH = os.path.join("assets", "stats.svg")
+EXCLUDED_REPOS = {
+    r.strip().lower()
+    for r in os.environ.get("EXCLUDED_REPOS", "").split(",")
+    if r.strip()
+}
 
 
 def graphql(query: str, variables: dict) -> dict:
@@ -31,8 +36,8 @@ def fetch_stats(username: str) -> dict:
           restrictedContributionsCount
         }
         repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
-          totalCount
           nodes {
+            name
             stargazerCount
             languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
               edges {
@@ -46,7 +51,10 @@ def fetch_stats(username: str) -> dict:
     }
     """
     data = graphql(query, {"login": username})["data"]["user"]
-    repos = data["repositories"]["nodes"]
+    repos = [
+        r for r in data["repositories"]["nodes"]
+        if r["name"].lower() not in EXCLUDED_REPOS
+    ]
     stars = sum(r["stargazerCount"] for r in repos)
     commits = (
         data["contributionsCollection"]["totalCommitContributions"]
@@ -64,7 +72,7 @@ def fetch_stats(username: str) -> dict:
     top_langs_pct = [(name, round((size / total_size) * 100, 1)) for name, size in top_langs]
 
     return {
-        "repos": data["repositories"]["totalCount"],
+        "repos": len(repos),
         "stars": stars,
         "commits": commits,
         "followers": data["followers"]["totalCount"],
