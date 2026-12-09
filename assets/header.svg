@@ -94,6 +94,6 @@
   <rect x="615" y="137" width="9" height="16" class="cursor"/>
 
   <!-- Bottom status line -->
-  <text x="24" y="200" class="mono dim">[STATUS: ONLINE]</text>
+  <text x="24" y="200" class="mono dim">[STATUS: ABROAD - POLIMI]</text>
   <text x="776" y="200" text-anchor="end" class="mono dim">[BLUE_LIGHT: BLOCKED]</text>
 </svg>

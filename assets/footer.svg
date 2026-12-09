@@ -1,4 +1,15 @@
-<svg width="800" height="80" viewBox="0 0 800 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="800" height="72" viewBox="0 0 800 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#008f11" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00ff41" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#008f11" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="24" y="62" width="752" height="4" rx="1"/>
+    </clipPath>
+  </defs>
+
   <style>
     .mono {
       font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
@@ -7,28 +18,40 @@
     }
     .dim {
       font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
-      font-size: 12px;
+      font-size: 11px;
       fill: #008f11;
     }
-    .pulse {
-      animation: pulseGlow 2.5s ease-in-out infinite;
+    .led {
+      fill: #00ff41;
+      animation: blinkLed 1.8s ease-in-out infinite;
     }
-    @keyframes pulseGlow {
-      0%, 100% { opacity: 0.4; }
+    .sweepLine {
+      animation: moveSweep 3.2s linear infinite;
+    }
+    @keyframes blinkLed {
+      0%, 100% { opacity: 0.25; }
       50% { opacity: 1; }
+    }
+    @keyframes moveSweep {
+      0% { transform: translateX(-180px); }
+      100% { transform: translateX(780px); }
     }
   </style>
 
-  <rect width="800" height="80" rx="10" fill="#000000" stroke="#008f11" stroke-width="1"/>
-  <path class="pulse" fill="#00ff41" opacity="0.12">
-    <animate attributeName="d" dur="6s" repeatCount="indefinite"
-      values="
-        M0,45 C200,70 400,20 600,50 C700,65 760,35 800,45 L800,80 L0,80 Z;
-        M0,55 C200,25 400,70 600,35 C700,20 760,60 800,55 L800,80 L0,80 Z;
-        M0,45 C200,70 400,20 600,50 C700,65 760,35 800,45 L800,80 L0,80 Z
-      "/>
-  </path>
+  <!-- Terminal box -->
+  <rect width="800" height="72" rx="10" fill="#000000" stroke="#008f11" stroke-width="1"/>
 
-  <text x="400" y="36" text-anchor="middle" class="mono">$ echo "EOF — thanks for visiting"</text>
-  <text x="400" y="58" text-anchor="middle" class="dim">[process exited with code 0]</text>
+  <!-- Left & right status LEDs -->
+  <circle cx="24" cy="34" r="4" class="led"/>
+  <circle cx="776" cy="34" r="4" class="led"/>
+
+  <!-- C++ terminal exit text -->
+  <text x="400" y="30" text-anchor="middle" class="mono">$ ./bySerJaibot</text>
+  <text x="400" y="50" text-anchor="middle" class="dim">Process finished with exit code 0</text>
+
+  <!-- Bottom bar with clipped sweep -->
+  <line x1="24" y1="64" x2="776" y2="64" stroke="#008f11" stroke-width="1" opacity="0.35"/>
+  <g clip-path="url(#barClip)">
+    <rect x="0" y="63" width="180" height="2" rx="1" fill="url(#sweep)" class="sweepLine"/>
+  </g>
 </svg>
