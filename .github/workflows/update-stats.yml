@@ -30,6 +30,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           GITHUB_ACTOR: ${{ github.repository_owner }}
+          EXCLUDED_REPOS: ${{ secrets.EXCLUDED_REPOS }}
         run: python .github/scripts/generate_stats.py
 
       - name: Commit updated stats
